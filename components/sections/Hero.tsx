@@ -43,7 +43,7 @@ export function Hero() {
             
             <div className="flex items-center gap-4">
               <Button variant="outline" size="lg" className="rounded-none h-14 px-6 border-white/20 hover:bg-white/5" asChild>
-                <a href="https://github.com/vinhco131025" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/coquach" target="_blank" rel="noopener noreferrer">
                   <Github className="w-5 h-5" />
                 </a>
               </Button>
